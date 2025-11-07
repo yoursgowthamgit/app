@@ -536,7 +536,15 @@ async def get_faculty_schedule(current_user: User = Depends(get_current_user)):
     # Find faculty record by email
     faculty = await db.faculty.find_one({"email": current_user.email}, {"_id": 0})
     if not faculty:
-        raise HTTPException(status_code=404, detail="Faculty record not found")
+        # Return empty schedule if faculty record doesn't exist yet
+        return {
+            "faculty": {
+                "name": current_user.name,
+                "email": current_user.email,
+                "department": current_user.department
+            },
+            "classes": []
+        }
     
     # Get all published timetables and filter entries for this faculty
     timetables = await db.timetables.find({"status": "published"}, {"_id": 0}).to_list(1000)
