@@ -1,0 +1,9 @@
+name,room_number,capacity,type
+Lecture Hall 1,LH-101,80,lecture_hall
+Lecture Hall 2,LH-102,80,lecture_hall
+Lecture Hall 3,LH-103,60,lecture_hall
+Classroom A,CR-201,50,lecture_hall
+Classroom B,CR-202,50,lecture_hall
+Computer Lab 1,LAB-301,40,lab
+Computer Lab 2,LAB-302,40,lab
+Seminar Room,SR-401,30,seminar_room

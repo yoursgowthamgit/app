@@ -1,0 +1,10 @@
+name,code,department,semester,section,credits,type,hours_per_week
+Data Structures,CS201,Computer Science,3,A,4,theory,4
+Algorithms,CS202,Computer Science,3,A,4,theory,4
+Database Systems,CS203,Computer Science,3,A,3,theory,3
+Computer Networks,CS204,Computer Science,3,A,3,theory,3
+Operating Systems,CS205,Computer Science,3,A,4,theory,4
+Data Structures Lab,CS201L,Computer Science,3,A,2,lab,2
+Database Lab,CS203L,Computer Science,3,A,2,lab,2
+Mathematics III,MA301,Computer Science,3,A,4,theory,4
+Digital Electronics,EC301,Computer Science,3,A,3,theory,3
